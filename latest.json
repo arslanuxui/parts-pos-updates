@@ -1,0 +1,22 @@
+{
+ "version": "0.8.2",
+ "size": 113228048,
+ "sha512": "553818a9b5518b5a4b032e0a690d07f030b10db6d68bef2ee970e36affe1b15938979e941d37e7523e85910fea5af5084183d6637212742624824e8495a0d6ed",
+ "parts": [
+  {
+   "name": "Parts-POS-0.8.2.1",
+   "size": 40000000,
+   "sha256": "2f0c14b1b958c4bdeaa58716767d1a3c85298919a2f1ccba24fdb4a0c527c71a"
+  },
+  {
+   "name": "Parts-POS-0.8.2.2",
+   "size": 40000000,
+   "sha256": "79a1e19cf75ee9707ed9b6cc0a78cddbf3f09a9bba6b185b90ba1e8da639c59c"
+  },
+  {
+   "name": "Parts-POS-0.8.2.3",
+   "size": 33228048,
+   "sha256": "eae7761cd27e5b2bce7ec8ed30dff8c7fc2518bd89bdab35021529ef196e919f"
+  }
+ ]
+}
